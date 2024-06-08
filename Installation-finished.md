@@ -1,6 +1,6 @@
-So you've probably installed your own HAL9000 using this installer and got this URL the installer - great! Now what? This page intends to help you with the next steps. First off, it is important that you restart the Linux system in which you installed the HAL9000. This is primarily due to two aspects:
+So you've probably installed your own HAL9000 using this installer and got this URL from the installer - great! Now what? This page intends to guide you with the next steps. First off, it is important that you restart the Linux system in which you installed the HAL9000. This is primarily due to two aspects:
 1. Ensure that the hardware-specific configurations are in effect (udev rules)
-2. Let systemd (user instance) start the HAL9000-specific services
+2. Let systemd (the user instance for the user 'hal9000') start the HAL9000-specific services
 
 # Runtime
 First off: You either have a
