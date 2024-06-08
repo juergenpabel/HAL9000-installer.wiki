@@ -34,7 +34,7 @@ The installed container images comes with a few "demo" commands. Multiple comman
 
 ## Command group: Reminder
 - **Let HAL remind you in a number of minutes**
-  - Set a timer for <X> minutes
+  - Set a timer for `<X>` minutes
 
 ## Command group: System shutdown/reboot
 - **Linux shutdown**
@@ -48,4 +48,5 @@ The installed container images comes with a few "demo" commands. Multiple comman
 
 # Changing voice commands
 tl;dr: "console" HTML user-interface on port 8080, first screen on first column.
+
 TODO
