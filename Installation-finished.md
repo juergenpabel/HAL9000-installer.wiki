@@ -20,6 +20,8 @@ If you've installed on a system with an Arduino (with a display) then you can ju
 The wake-word is "OK, HAL". The installed wake-word-engine (openwakeword) has a pretty low false-positive rate but that comes with a only-good-enough false-negative rate, so you might have to repeat that wake-word every now and than. As an alternative, the voice activation can also be triggered from the user-interface: it should be the very first menu item listed when you use the control (physical) rotaries / (HTML) buttons.
 
 # Voice commands
+> > ****Important****: The TTS model is loaded when the first voice command is to be spoken - on a Pi Zero this takes about 10 seconds; currently there is no UI indication about this state. It's probably easiest to just wait until the timeout triggers and HAL responds with "I am sorry, I did not understand you" - and just trigger a new prompt. This happens only on the very first interaction after startup and will be adressed (soon'ish) by pre-loading the TTS model during startup.
+
 The installed container images comes with a few "demo" commands. Multiple command variants are usually configured as listed below - some variations are just simply different ways of phrasing the same intent but some variations exist because the text-to-speech (TTS) engine might churn out slightly different wordings (for example: "shutdown" vs. "shut down")
 
 ## Command group: Date/time query
